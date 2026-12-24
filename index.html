@@ -1,35 +1,38 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Coming Soon!</title>
-  <style>
-    body {
-      margin: 0;
-    }
-    img {
-      width: 100vw;
-      height: 100vh;
-      object-fit: cover;
-      display: none;
-    }
-    #desktop {
-      display: block;
-    }
-
-    @media only screen and (max-width: 768px) {
-      #desktop {
-        display: none;
-      }
-      #mobile {
-        display: block;
-      }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>worx.sa | OPS</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Inter:wght@400;500&family=Poppins:wght@600&display=swap">
+<style>
+*{box-sizing:border-box;margin:0}
+body{min-height:100vh;display:flex;flex-direction:column;background:#000;color:#fff;font:17px/1.6 Inter,'Segoe UI',system-ui,sans-serif}
+header,main,footer{width:100%;padding-inline:clamp(24px,7vw,112px)}
+header{padding-top:clamp(24px,5vh,48px)}
+.logo{position:relative;overflow:hidden;width:clamp(150px,16vw,210px);aspect-ratio:368/307;margin-left:-8px}
+.logo img{position:absolute;width:417.4%;left:-162.8%;top:-133.6%}
+main{flex:1;display:flex;flex-direction:column;justify-content:center;padding-block:40px}
+h1{font:600 clamp(60px,16vw,216px)/1 Poppins,'Segoe UI',sans-serif;letter-spacing:-.045em;margin-left:-.04em}
+.hi{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 48px;margin-top:clamp(24px,4vh,44px);font-size:clamp(19px,2.2vw,30px);line-height:1.5}
+[lang=ar]{font-family:Cairo,Tahoma,Arial,sans-serif}
+.hi [lang=ar]{font-weight:700}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 48px;padding-block:24px;border-top:8px solid;border-image:linear-gradient(90deg,#d4317b,#e05550,#f0ab30) 1}
+</style>
 </head>
 <body>
-  <img id="desktop" src="comingsoon2.png" alt="Coming Soon Desktop" />
-  <img id="mobile" src="comingsoon-mobile.png" alt="Coming Soon Mobile" />
+<header><div class="logo"><img src="OSC_logo_pure_OLED_black.png" alt="Office Supplies Company (OPS)"></div></header>
+<main>
+<h1>worx.sa</h1>
+<div class="hi">
+<p>Hi, this is worx.sa, by OPS.</p>
+<p lang="ar" dir="rtl">مرحباً، هذا موقع <bdi>worx.sa</bdi> من لوازم المكتب</p>
+</div>
+</main>
+<footer>
+<p>Complete Solutions for the Work Environment</p>
+<p lang="ar" dir="rtl">حلول متكاملة لبيئة العمل</p>
+</footer>
 </body>
 </html>
